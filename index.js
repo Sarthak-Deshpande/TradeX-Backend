@@ -15,8 +15,13 @@ const dbURL = process.env.MONGO_URL;
 const app = express();
 
 // Middleware
-app.use(cors());
-app.use(express.json());
+app.use(cors({
+    origin: [
+        'http://localhost:3000',
+        'https://tradex-frontend.onrender.com'
+    ],
+    credentials: true
+}));
 
 app.use('/auth', AuthRouter);
 
