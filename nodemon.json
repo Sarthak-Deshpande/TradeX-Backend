@@ -1,0 +1,12 @@
+{
+    "watch": [
+        "*.js",
+        "Routes/",
+        "Models/"
+    ],
+    "ext": "js",
+    "ignore": [
+        "../frontend/",
+        "../frontend/src/"
+    ]
+}
